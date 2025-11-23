@@ -1,0 +1,11 @@
+D:\cursos\fundamentos de algoritmos\practica04\practicat4\practicat4\bin\Debug\practicat4.exe.config
+D:\cursos\fundamentos de algoritmos\practica04\practicat4\practicat4\bin\Debug\practicat4.exe
+D:\cursos\fundamentos de algoritmos\practica04\practicat4\practicat4\bin\Debug\practicat4.pdb
+D:\cursos\fundamentos de algoritmos\practica04\practicat4\practicat4\obj\Debug\practicat4.csproj.AssemblyReference.cache
+D:\cursos\fundamentos de algoritmos\practica04\practicat4\practicat4\obj\Debug\practicat4.Properties.Resources.resources
+D:\cursos\fundamentos de algoritmos\practica04\practicat4\practicat4\obj\Debug\practicat4.csproj.GenerateResource.cache
+D:\cursos\fundamentos de algoritmos\practica04\practicat4\practicat4\obj\Debug\practicat4.csproj.CoreCompileInputs.cache
+D:\cursos\fundamentos de algoritmos\practica04\practicat4\practicat4\obj\Debug\practicat4.exe
+D:\cursos\fundamentos de algoritmos\practica04\practicat4\practicat4\obj\Debug\practicat4.pdb
+D:\cursos\fundamentos de algoritmos\practica04\practicat4\practicat4\obj\Debug\practicat4.exe.config
+D:\cursos\fundamentos de algoritmos\practica04\practicat4\practicat4\obj\Debug\practicat4.Form1.resources

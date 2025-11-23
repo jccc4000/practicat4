@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\cursos\\fundamentos de algoritmos\\practica04\\practicat4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5732E650-7FE9-44C9-95FE-15DFBD16B624}|practicat4\\practicat4.csproj|D:\\cursos\\fundamentos de algoritmos\\practica04\\practicat4\\practicat4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5732E650-7FE9-44C9-95FE-15DFBD16B624}|practicat4\\practicat4.csproj|solutionrelative:practicat4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5732E650-7FE9-44C9-95FE-15DFBD16B624}|practicat4\\practicat4.csproj|d:\\cursos\\fundamentos de algoritmos\\practica04\\practicat4\\practicat4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5732E650-7FE9-44C9-95FE-15DFBD16B624}|practicat4\\practicat4.csproj|solutionrelative:practicat4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5732E650-7FE9-44C9-95FE-15DFBD16B624}|practicat4\\practicat4.csproj|d:\\cursos\\fundamentos de algoritmos\\practica04\\practicat4\\practicat4\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5732E650-7FE9-44C9-95FE-15DFBD16B624}|practicat4\\practicat4.csproj|solutionrelative:practicat4\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\cursos\\fundamentos de algoritmos\\practica04\\practicat4\\practicat4\\Form1.cs",
+              "RelativeDocumentMoniker": "practicat4\\Form1.cs",
+              "ToolTip": "D:\\cursos\\fundamentos de algoritmos\\practica04\\practicat4\\practicat4\\Form1.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "practicat4\\Form1.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T14:30:46.941Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "D:\\cursos\\fundamentos de algoritmos\\practica04\\practicat4\\practicat4\\Producto.cs",
+              "RelativeDocumentMoniker": "practicat4\\Producto.cs",
+              "ToolTip": "D:\\cursos\\fundamentos de algoritmos\\practica04\\practicat4\\practicat4\\Producto.cs",
+              "RelativeToolTip": "practicat4\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T19:07:29.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\cursos\\fundamentos de algoritmos\\practica04\\practicat4\\practicat4\\Form1.cs",
+              "RelativeDocumentMoniker": "practicat4\\Form1.cs",
+              "ToolTip": "D:\\cursos\\fundamentos de algoritmos\\practica04\\practicat4\\practicat4\\Form1.cs*",
+              "RelativeToolTip": "practicat4\\Form1.cs*",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAkwJoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T16:44:19.31Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
